@@ -1,0 +1,11 @@
+Hier wird es über die Verbindung der Glücksspiele und des Aberglauben. Die interessantesten Fakten über Casino-Spiele und Aberglauben. 
+ # Interessante Fakten über Casino und Aberglaube
+Jeder ist mehr oder weniger abergläubisch, weil so die Menschennatur ist. Besonders die Casino-Spieler, die spannende Automatenspiele wie [Book of Ra mit Echtgeld](http://book-of-ra-slot.com/) regelmäßig spielen, haben bestimmte glückliche und unglückliche Zeichen. Und im vorliegenden Beitrag lenken wir Ihre Aufmerksamkeit auf die Verbindung der Casino-Spiele und des Aberglauben. 
+ ## Die Zahl 7 und Glücksspiele
+Alle Glücksspieler haben wahrscheinlich bemerkt, dass viele traditionelle Slots in ihren Namen die Zahl 7 haben oder diese Zahl als ein Spielsymbol benutzen. Das ist aber nicht ohne Grund, da 7 schon seit Anfang der Geschichte als eine Glückszahl gilt. Im Alten Rom, Indien und anderen antiken Ländern hatte diese Zahl eine mystische Bedeutung. Und bis heute ist die Tradition der Verehrung dieser Zahl erhalten geblieben, weil sie im Christentum auch eine wichtige Rolle spielt. Für Casino-Spieler ist 7 eine glückliche Zahl, die die Fähigkeit hat, ihre Gewinnchancen zu steigen. 
+ ## Aberglaube der Craps-Spieler
+Es ist interessant, dass Craps-Spieler glauben, dass sie dank den besonderen Ritualen Ihre Gewinnmöglichkeiten erhöhen können. Wenn zum Beispiel, ein Spieler die Würfel auf den Boden hinwirft, ist es ein schlechtes Zeichen. In diesem Fall sagt er „gleicher Würfel“, um Misserfolg zu vermeiden. 
+ ## Das geheimnisvolle Roulette
+Einige abergläubische Menschen haben Angst vor dem Roulette und bezeichnen es als ein Rad des Teufels. Die Ursache liegt darin, dass die gesamte Summe der Zahle auf dem Roulette-Rad 666 beträgt. Im Christentum gilt diese Zahl als die Zahl des Antichristen. 
+ ## Fazit
+Aberglaube und Glücksspiele sind eng miteinander verbunden. In den meisten Casino-Spielen hängt der Erfolg des Spielers von seinem Glück ab und deshalb erstellen die Menschen verschiedene Legenden über glückliche und unglückliche Zeichen. Trotzdem gibt es keine überzeugenden Gründe, an diese Legenden zu glauben. 
